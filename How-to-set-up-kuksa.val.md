@@ -8,7 +8,7 @@ $ sudo apt install git cmake
 $ sudo apt install libblkid-dev e2fslibs-dev libboost-all-dev libaudit-dev libssl-dev mosquitto libmosquitto-dev libglib2.0-dev
 ```
 
-## Install DIAS kuksa.val fork
+## Install kuksa.val
 
 ```
 $ git clone https://github.com/eclipse/kuksa.val.git 
