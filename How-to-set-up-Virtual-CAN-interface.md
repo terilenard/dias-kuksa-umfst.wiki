@@ -1,5 +1,10 @@
 # How to set up Virtual CAN interface
 
+## Required tools
+```
+$ sudo apt install can-utils
+```
+
 ## Virtual CAN Interface
 
 Creating and setting up the virtual can interface
