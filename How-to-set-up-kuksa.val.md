@@ -11,7 +11,7 @@ $ sudo apt install libblkid-dev e2fslibs-dev libboost-all-dev libaudit-dev libss
 ## Install DIAS kuksa.val fork
 
 ```
-$ git clone https://github.com/junh-ki/kuksa.val.git 
+$ git clone https://github.com/eclipse/kuksa.val.git 
 $ cd kuksa.val
 $ mkdir build
 $ cd build
