@@ -4,7 +4,7 @@
 cmake 3.13 or higher
 
 ```
-sudo apt install git cmake
+sudo apt install git cmake python3-pip
 ```
 ```
 sudo apt install libblkid-dev e2fslibs-dev libboost-all-dev libaudit-dev libssl-dev mosquitto libmosquitto-dev libglib2.0-dev
@@ -68,8 +68,10 @@ git clone --recurse-submodules https://github.com/GENIVI/vehicle_signal_specific
 
 Modify __Makefile__ TODO: add git link to Makefile
 
-```
+Install dependencies
 
+```
+pip3 install anytree deprecation stringcase pyyaml
 ```
 
 
