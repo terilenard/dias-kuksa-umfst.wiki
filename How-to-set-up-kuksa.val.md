@@ -87,11 +87,12 @@ We need to roleback __vss-tools__ to a previous version:
 ```
 cd vehicle_signal_specification/vss-tools
 ```
-```
+
 ```
 git checkout b287be7
 ```
 Setup:
+```
 pip3 install -e .
 ```
 ```
