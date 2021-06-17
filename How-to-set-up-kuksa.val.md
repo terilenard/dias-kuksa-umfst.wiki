@@ -10,6 +10,10 @@ sudo apt install git cmake
 sudo apt install libblkid-dev e2fslibs-dev libboost-all-dev libaudit-dev libssl-dev mosquitto libmosquitto-dev libglib2.0-dev
 ```
 
+Clone helper DIAS repository
+```
+git clone https://github.com/junh-ki/dias_kuksa.git
+```
 ## Increase swap size
 
 Temporary turn off swapping:
@@ -55,3 +59,17 @@ cmake ..
 ```
 make
 ```
+
+## Install vehicle signal specification
+
+```
+git clone --recurse-submodules https://github.com/GENIVI/vehicle_signal_specification.git
+```
+
+Modify __Makefile__ TODO: add git link to Makefile
+
+```
+
+```
+
+
