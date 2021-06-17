@@ -7,7 +7,7 @@ $ sudo apt install can-utils
 
 To enable a CAN controller (e.g., MCP2515) the __/boot/config.txt__ must be edited, the spi enabled, and a kernel overlay added for the controller. For convenience we are using a MCP2515 CAN controller.
 
-Edit as root __/boot/config.txt
+Edit as root __/boot/config.txt__
 ```
 sudo nano /boot/config.txt
 ```
