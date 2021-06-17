@@ -5,6 +5,40 @@
 $ sudo apt install can-utils
 ```
 
+To enable a CAN controller (e.g., MCP2515) the __/boot/config.txt__ must be edited, the spi enabled, and a kernel overlay added for the controller. For convenience we are using a MCP2515 CAN controller.
+
+Edit as root __/boot/config.txt
+```
+sudo nano /boot/config.txt
+```
+Uncomment the line
+```
+dtparam=spi=on
+```
+Above the __dtparam__ line add the overlay
+```
+dtoverlay=mcp2515-can0,oscillator=8000000,interrupt=12
+dtoverlay=spi=1cs
+```
+After, reboot.
+Depending on your CAN controller, and how it is linked to the raspberrypi, the parameters may differ.
+After boot, setup the new CAN interface
+```
+sudo ip link set can0 up type can bitrate 250000
+```
+And finally, to make it persistent append the following lines in __/etc/network/interfaces
+```
+auto can0
+iface can0 can static
+    bitrate 250000
+```
+# How to set up Virtual CAN interface
+
+## Required tools
+```
+$ sudo apt install can-utils
+```
+
 ## Virtual CAN Interface
 
 Creating and setting up the virtual can interface
