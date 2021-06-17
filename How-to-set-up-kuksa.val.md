@@ -1,8 +1,38 @@
 # Docker kuksa.val
 
 ## Requirements
+
+Install docker
 ```
-sudo apt install docker
+curl -sSL https://get.docker.com | sh
+```
+Add your current user in _docker_ group
+```
+sudo usermod -aG docker pi
+```
+
+## Setup
+Since kuksa.val does not provide a armhf docker image, we need to build it manually.
+
+Navigate to root directory in kuksa.val local repository and start building 
+```
+cd kuksa.val
+```
+
+Build
+```
+docker buildx build --platform=linux/armhf -f ./docker/Dockerfile -t armhf/kuksa-val:myversion  .
+```
+
+Import the downloaded docker image
+```
+docker load -i kuksa-val-be15568-arm64.tar.xz 
+```
+
+Run
+```
+docker run -it --rm -v $HOME/kuksaval.config:/config  -p 127.0.0.1:8090:8090 -e LOG_LEVEL=ALL arm64/kuksa-val:be15568
+
 ```
 # Manual build kuksa.val
 
