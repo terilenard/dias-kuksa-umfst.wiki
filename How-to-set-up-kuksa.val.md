@@ -103,3 +103,11 @@ Now we can build change directory to __vehicle_signal_specification__ and build
 make
 ```
 
+## Run kuksa.val
+```
+cd kuksa.val/build/src
+```
+```
+./kuksa-val-server --vss ../../../vehicle_signal_specification/vss_rel_2.2-develop.json --insecure --log-level ALL
+```
+
