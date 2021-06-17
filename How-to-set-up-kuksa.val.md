@@ -14,6 +14,10 @@ sudo usermod -aG docker pi
 ## Setup
 Since kuksa.val does not provide a armhf docker image, we need to build it manually.
 
+If you didn't cloned the kuksa.val repository then:
+```
+git clone --recursive https://github.com/eclipse/kuksa.val.git
+```
 Navigate to root directory in kuksa.val local repository and start building 
 ```
 cd kuksa.val
