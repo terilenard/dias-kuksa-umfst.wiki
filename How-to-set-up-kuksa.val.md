@@ -1,3 +1,9 @@
+# Docker kuksa.val
+
+## Requirements
+```
+sudo apt install docker
+```
 # Manual build kuksa.val
 
 ## Requirements
