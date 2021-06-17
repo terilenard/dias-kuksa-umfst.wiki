@@ -83,11 +83,15 @@ Copy the DIAS __spec__ directory
 ```
 cp -r dias_kuksa/utils/in-vehicle/vss_structure_example/spec vehicle_signal_specification/
 ```
-Setup the __vss-tools__ project:
+We need to roleback __vss-tools__ to a previous version:
 ```
 cd vehicle_signal_specification/vss-tools
 ```
 ```
+```
+git checkout b287be7
+```
+Setup:
 pip3 install -e .
 ```
 ```
