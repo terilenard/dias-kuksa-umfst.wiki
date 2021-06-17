@@ -74,4 +74,13 @@ Install dependencies
 pip3 install anytree deprecation stringcase pyyaml
 ```
 
+Replace _spec_ directory from _vehicle_signal_specification_ with the DIAS one. Save the current __spec_
+_ directory:
+```
+mv vehicle_signal_specification/spec vehicle_signal_specification/spec_
+```
+Copy the DIAS __spec__ directory
+```
+cp -r dias_kuksa/utils/in-vehicle/vss_structure_example/spec vehicle_signal_specification/
+```
 
