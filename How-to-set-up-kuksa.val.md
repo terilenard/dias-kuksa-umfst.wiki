@@ -1,4 +1,4 @@
-# How to set up kuksa.val
+# Manual build kuksa.val
 
 ## Requirements
 cmake 3.13 or higher
