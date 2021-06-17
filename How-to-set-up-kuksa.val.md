@@ -83,6 +83,16 @@ Copy the DIAS __spec__ directory
 ```
 cp -r dias_kuksa/utils/in-vehicle/vss_structure_example/spec vehicle_signal_specification/
 ```
+Setup the __vss-tools__ project:
+```
+cd vehicle_signal_specification/vss-tools
+```
+```
+pip3 install -e .
+```
+```
+pip3 install -r requirements.txt
+```
 Now we can build change directory to __vehicle_signal_specification__ and build
 ```
 make
