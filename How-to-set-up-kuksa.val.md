@@ -83,4 +83,8 @@ Copy the DIAS __spec__ directory
 ```
 cp -r dias_kuksa/utils/in-vehicle/vss_structure_example/spec vehicle_signal_specification/
 ```
+Now we can build change directory to __vehicle_signal_specification__ and build
+```
+make
+```
 
