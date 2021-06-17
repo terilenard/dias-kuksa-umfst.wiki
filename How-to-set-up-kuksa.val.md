@@ -4,8 +4,10 @@
 cmake 3.13 or higher
 
 ```
-$ sudo apt install git cmake
-$ sudo apt install libblkid-dev e2fslibs-dev libboost-all-dev libaudit-dev libssl-dev mosquitto libmosquitto-dev libglib2.0-dev
+sudo apt install git cmake
+```
+```
+sudo apt install libblkid-dev e2fslibs-dev libboost-all-dev libaudit-dev libssl-dev mosquitto libmosquitto-dev libglib2.0-dev
 ```
 
 ## Increase swap size
@@ -27,16 +29,29 @@ sudo nano /etc/dphys-swapfile
 Initialize and turn on swapping
 ```
 sudo dphys-swapfile setup
+```
+```
 sudo dphys-swapfile start
 ```
 
 ## Install kuksa.val
 
 ```
-$ git clone --recursive https://github.com/eclipse/kuksa.val.git
-$ cd kuksa.val
-$ mkdir build
-$ cd build
-$ cmake ..
-$ make
+git clone --recursive https://github.com/eclipse/kuksa.val.git
+```
+```
+cd kuksa.val
+```
+```
+mkdir build
+```
+```
+cd build
+```
+```
+cmake ..
+```
+
+```
+make
 ```
