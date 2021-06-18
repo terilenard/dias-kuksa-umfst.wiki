@@ -1,4 +1,5 @@
 # Docker kuksa.val
+Before building the docker image, we strongly recommend to build it on a stronger machine, and then copy it on the raspberry pi.
 
 ## Requirements
 
@@ -8,7 +9,7 @@ curl -sSL https://get.docker.com | sh
 ```
 Add your current user in _docker_ group
 ```
-sudo usermod -aG docker pi
+sudo usermod -aG docker <user>
 ```
 
 ## Setup
@@ -23,7 +24,7 @@ Navigate to root directory in kuksa.val local repository and start building
 cd kuksa.val
 ```
 
-Before building the docker image, we strongly recommend to build it on a stronger machine, and then copy it on the raspberry pi.
+
 Build:
 ```
 docker buildx build --platform=linux/armhf -f ./docker/Dockerfile -t armhf/kuksa-val:myversion  .
@@ -34,7 +35,7 @@ docker save -o armhf-kuksa.val armhf/kuksa-val:myversion
 ```
 And now, you can copy the built image to raspberry pi:
 ```
-scp armhf-kuksa.val pi@raspberrypi:/<path>
+scp armhf-kuksa.val <user>@raspberrypi:/<path>
 ```
 
 Import the downloaded docker image
