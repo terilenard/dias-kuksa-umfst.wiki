@@ -59,3 +59,9 @@ python3 dbcfeeder.py -d vcan0 -j ../../../kuksa_certificates/jwt/super-admin.jso
 
 ## Setup j1939feeder.py
 
+In __kuksa.val/clients/feeder/dbc2val/__ set in _config.ini_ the _j1939_ parameter to _true_.
+
+Navigate back in __kuksa.val/clients/feeder/dbc2val/_ and execute the feeder script:
+```
+python3 dbcfeeder.py -d vcan0 -j ../../../kuksa_certificates/jwt/super-admin.json.token --dbc can-db.dbc --mapping dias_mapping.yml
+```
