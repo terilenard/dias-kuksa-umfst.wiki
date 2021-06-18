@@ -1,4 +1,4 @@
-# How to set up Virtual CAN interface
+# How to set up access to physical CAN interface
 
 ## Required tools
 ```
