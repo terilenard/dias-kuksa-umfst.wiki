@@ -9,7 +9,9 @@ Welcome to the dias-kuksa-umfst wiki!
 
 [2. How to set up kuksa.val](https://github.com/terilenard/dias-kuksa-umfst/wiki/How-to-set-up-kuksa.val)
 
-[3. DBFeeder to kuksa.val](https://github.com/terilenard/dias-kuksa-umfst/wiki/How-to-setup-dbfeeder-to-kuksa.val)
+[3. DBCFeeder to kuksa.val](https://github.com/terilenard/dias-kuksa-umfst/wiki/How-to-setup-dbfeeder-to-kuksa.val)
+
+[4. kuksa.val to cloudfeeder](https://github.com/terilenard/dias-kuksa-umfst/wiki/kuksa.val-to-cloudfeeder.py)
 
 # Raspberry Pi 4
 
