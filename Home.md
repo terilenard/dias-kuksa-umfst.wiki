@@ -17,3 +17,5 @@ Welcome to the dias-kuksa-umfst wiki!
 [1. Set up CAN interfaces](https://github.com/terilenard/dias-kuksa-umfst/wiki/How-to-set-up-CAN-interfaces)
 
 [2. How to set up kuksa.val](https://github.com/terilenard/dias-kuksa-umfst/wiki/How-to-set-up-kuksa.val)
+
+## Cloud
