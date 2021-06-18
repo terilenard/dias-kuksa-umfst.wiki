@@ -4,6 +4,8 @@ Welcome to the dias-kuksa-umfst wiki!
 
 ## Data consumer 
 [1. Set up CAN interfaces](https://github.com/terilenard/dias-kuksa-umfst/wiki/How-to-set-up-CAN-interfaces)
+* [Set up access to physical CAN interface](https://github.com/terilenard/dias-kuksa-umfst/wiki/How-to-set-up-CAN-interfaces#how-to-set-up-access-to-physical-can-interface)
+* [Set up virtual CAN bus](https://github.com/terilenard/dias-kuksa-umfst/wiki/How-to-set-up-CAN-interfaces#how-to-set-up-virtual-can-interface)
 
 [2. How to set up kuksa.val](https://github.com/terilenard/dias-kuksa-umfst/wiki/How-to-set-up-kuksa.val)
 
