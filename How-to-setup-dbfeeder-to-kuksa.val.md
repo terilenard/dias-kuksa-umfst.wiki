@@ -3,7 +3,7 @@ The steps bellow should be followed additionally to the DIAS Kuksa Guide in this
 
 ## Requirements
 ```
-pip3 install python-can cantools serial websockets
+pip3 install python-can cantools serial websockets j1939
 ```
 A .dbc file will be used by the _dbcfeeder.py_:
 ```
@@ -19,7 +19,16 @@ cd dias_kuksa.val
 ```
 git clone https://github.com/junh-ki/kuksa.val.git
 ```
-
+Required for j1939 support the following repository must be installed:
+```
+git clone https://github.com/benkfra/j1939.git
+```
+```
+cd j1939
+```
+```
+pip3 install .
+```
 ## Setup
 
 Copy required files from dias _kuksa.val_ fork to your local __kuksa.val__ repository:
@@ -45,5 +54,5 @@ cd kuksa.val/clients/feeder/dbc2val/
 ```
 Execute the script:
 ```
-python3 dbcfeeder.py -d vcan0 -j ../../../certificates/jwt/super-admin.json.token --dbc can-db.dbc --mapping mapping.yml
+python3 dbcfeeder.py -d vcan0 -j ../../../kuksa_certificates/jwt/super-admin.json.token --dbc can-db.dbc --mapping dias_mapping.yml
 ```
