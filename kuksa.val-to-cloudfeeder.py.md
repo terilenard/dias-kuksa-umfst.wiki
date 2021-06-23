@@ -2,8 +2,10 @@
 ## Requirements
 ```
 sudo apt-get install mosquitto mosquitto-clients
-pip3 install pygments cmd2
+pip3 install pygments
+pip3 install -Iv cmd2==1.4.0
 ```
+! Do not update cmd2 to latest version, it will not work!
 
 ## Setup
 
