@@ -35,14 +35,24 @@ def push(self,path,value):
 Edit kuksa.val/clients/vss-testclient/cloudfeeder.py and change the **checkPath** method as follows:	
 ```
 def checkPath(client, path):
-	val = client.do_getValue(path)
-	val = json.loads(val)
-	val = val['value']
+     -> val = client.do_getValue(path)
+     -> val = json.loads(val)
+     -> val = val['value']
 
 	if val == "---":
 		return 0.0
 	else:
 		return float(val)
+```
+Edit /home/pi/kuksa/dias_kuksa.val/kuksa.val/clients/vss-testclient/testclient.py and change the **do_getValue** method as follows:
+```
+   def do_getValue(self, args):
+        """Get the value of a parameter"""
+        if self.checkConnection():
+            resp = self.commThread.getValue(args.Parameter)
+            print(highlight(resp, lexers.JsonLexer(), formatters.TerminalFormatter()))
+        self.pathCompletionItems = []
+     -> return resp
 ```
 ## Starting the cloud feeder
 
