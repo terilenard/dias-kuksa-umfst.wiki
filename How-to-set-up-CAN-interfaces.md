@@ -24,13 +24,15 @@ After, reboot.
 Depending on your CAN controller, and how it is linked to the raspberrypi, the parameters may differ.
 After boot, setup the new CAN interface
 ```
-sudo ip link set can0 up type can bitrate 250000
+sudo ip link set can0 up type can bitrate 500000 loopback off restart-ms 100
 ```
 And finally, to make it persistent append the following lines in __/etc/network/interfaces
 ```
 auto can0
-iface can0 can static
-    bitrate 250000
+iface can0 inet manual
+   pre-up /sbin/ip link set can0 type can bitrate 500000 loopback off restart-ms 100
+   up /sbin/ifconfig can0 up
+   down /sbin/ifconfig can0 down
 ```
 # How to set up Virtual CAN interface
 
