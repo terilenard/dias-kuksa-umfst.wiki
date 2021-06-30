@@ -15,6 +15,8 @@ Welcome to the dias-kuksa-umfst wiki!
 
 [4. kuksa.val to cloudfeeder](https://github.com/terilenard/dias-kuksa-umfst/wiki/kuksa.val-to-cloudfeeder.py)
 
+[5. Pycan Utils](https://github.com/terilenard/dias-kuksa-umfst/wiki/Pycan-Utils)
+
 ## Data Consumer
 
 # Raspberry Pi 4
@@ -31,5 +33,7 @@ Welcome to the dias-kuksa-umfst wiki!
 [3. DBCFeeder to kuksa.val](https://github.com/terilenard/dias-kuksa-umfst/wiki/How-to-setup-dbfeeder-to-kuksa.val)
 
 [4. kuksa.val to cloudfeeder](https://github.com/terilenard/dias-kuksa-umfst/wiki/kuksa.val-to-cloudfeeder.py)
+
+[5. Pycan Utils](https://github.com/terilenard/dias-kuksa-umfst/wiki/Pycan-Utils)
 
 ## Data Consumer
