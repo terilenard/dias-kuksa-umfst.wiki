@@ -26,7 +26,7 @@ After boot, setup the new CAN interface
 ```
 sudo ip link set can0 up type can bitrate 500000 loopback off restart-ms 100
 ```
-And finally, to make it persistent append the following lines in __/etc/network/interfaces
+And finally, to make it persistent append the following lines in __/etc/network/interfaces__
 ```
 auto can0
 iface can0 inet manual
