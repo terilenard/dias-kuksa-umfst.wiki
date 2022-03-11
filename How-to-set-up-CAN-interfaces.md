@@ -38,7 +38,7 @@ mcp2515-can2.dtbo can be found [here](https://github.com/terilenard/dias-hackath
 
 After, reboot.
 Depending on your CAN controller, and how it is linked to the raspberrypi, the parameters may differ.
-After boot, setup the new CAN interface
+After boot, setup the new CAN interface (can0, can1, etc. )
 ```
 sudo ip link set can0 up type can bitrate 500000 loopback off restart-ms 100
 ```
