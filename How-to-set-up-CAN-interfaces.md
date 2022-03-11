@@ -18,7 +18,7 @@ dtparam=spi=on
 Above the __dtparam__ line add the overlay
 ```
 dtoverlay=mcp2515-can0,oscillator=8000000,interrupt=12
-dtoverlay=spi=1cs
+dtoverlay=spi-1cs
 ```
 After, reboot.
 Depending on your CAN controller, and how it is linked to the raspberrypi, the parameters may differ.
