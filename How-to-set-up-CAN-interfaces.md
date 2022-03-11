@@ -15,11 +15,26 @@ Uncomment the line
 ```
 dtparam=spi=on
 ```
-Above the __dtparam__ line add the overlay
+Above the __dtparam__ line add the overlay as follows:
+if the MCP is connected on SPI0.0 add the following lines
 ```
 dtoverlay=mcp2515-can0,oscillator=8000000,interrupt=12
 dtoverlay=spi-1cs
 ```
+or
+```
+dtoverlay=mcp2515-can0,oscillator=8000000,interrupt=12
+dtoverlay=spi-bcm283
+```
+
+if the MCP is connected on SPI1.0 then copy the mcp2515-can2.dtbo file to /boot/overlays
+and add the following lines:
+
+```
+dtoverlay=spi1-1cs,cs0_pin=16,cs0_spidev=off
+dtoverlay=mcp2515-can2,oscillator=8000000,interrupt=26
+```
+
 After, reboot.
 Depending on your CAN controller, and how it is linked to the raspberrypi, the parameters may differ.
 After boot, setup the new CAN interface
