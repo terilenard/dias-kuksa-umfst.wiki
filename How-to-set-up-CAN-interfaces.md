@@ -24,7 +24,7 @@ dtoverlay=spi-1cs
 or
 ```
 dtoverlay=mcp2515-can0,oscillator=8000000,interrupt=12
-dtoverlay=spi-bcm283
+dtoverlay=spi-bcm2835
 ```
 
 if the MCP is connected on SPI1.0 then copy the mcp2515-can2.dtbo file to /boot/overlays
