@@ -34,6 +34,7 @@ and add the following lines:
 dtoverlay=spi1-1cs,cs0_pin=16,cs0_spidev=off
 dtoverlay=mcp2515-can2,oscillator=8000000,interrupt=26
 ```
+mcp2515-can2.dtbo can be found [here](https://github.com/terilenard/dias-hackathon-testbed1/tree/main/dependencies)
 
 After, reboot.
 Depending on your CAN controller, and how it is linked to the raspberrypi, the parameters may differ.
